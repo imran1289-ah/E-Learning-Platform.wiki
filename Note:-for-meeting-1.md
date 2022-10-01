@@ -1,1 +1,1 @@
-Please note this meeting minutes were created before the deadline extension. The second meeting on Thursday was thus moved to Wednesday of the following week and the plans for Saturday were moved as well. 
+Please note this meeting minute was created before the deadline extension. The second meeting on Thursday was thus moved to Wednesday of the following week and the plans for Saturday were moved as well. 
