@@ -11,8 +11,8 @@
 * Went over work completed
 * Gathered some more team questions to ask project coordinator 
 *  Identified work that is started but not yet complete: 
-> > Stakeholder Descriptions (Stakeholder summary + user summary + user environment + key stakeholder/user needs) : Titouan, Alp, Joe, Arsany
-> > Use case diagram (of core features ?): Titouan, Alp
+ > > Stakeholder Descriptions (Stakeholder summary + user summary + user environment + key stakeholder/user needs) : Titouan, Alp, Joe, Arsany
+ > > Use case diagram (of core features ?): Titouan, Alp
 
 ***
 
