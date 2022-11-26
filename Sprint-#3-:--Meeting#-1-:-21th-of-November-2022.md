@@ -1,7 +1,7 @@
 **Basic Information:**
 * Date: 21th of November 2022
 * Time: 7:30 PM ~ 8:30 PM
-* Duration: 30 minutes
+* Duration: 1 Hour
 * Participants: Imran Ahmed (40172931 Leader), Joe El-Khoury (40173108), Ali Alp Erdinc (40172910), Arsany Fahmy (40157267), Hao Yi Liu (40174210), Pai Peng (40155601), Titouan Sablé (40179062), Steven Franchetto (40112243)
 * Subjects: Starting phase three and dividing the workload:
 
@@ -15,4 +15,4 @@
 > > Front End UI of website : Hao Yi, Pai, Titouan, Alp, Joe
 ***
 **To DO**
-For Friday (Next Full team meeting) : Ask questions to project coordinator and decide on UI look/ begin making UI
+*For Friday (Next Full team meeting) : Ask questions to project coordinator and decide on UI look/ begin making UI
